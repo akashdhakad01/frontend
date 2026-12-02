@@ -1,0 +1,32 @@
+body{
+   
+
+}
+
+h1{
+   font-size: 45px;
+   text-align: center;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+}
+
+h2{
+   text-align: center;
+   font-size: 30px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+form{
+    text-align: center;
+    font-size: 30px;
+    border-color: rgb(17, 16, 16);
+    border-width: 5px;
+    background-color: rgb(9, 134, 171);
+    margin-top: 50px;
+    margin-right: 400px;
+    margin-left: 400px;
+    margin-bottom: 50px;
+    padding: 20px;
+    border-radius: 20px;
+    background-image: url("../image/images.jfif");
+}
