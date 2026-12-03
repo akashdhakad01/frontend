@@ -1,61 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>instagram</title>
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="../css/css/register.css">
 </head>
-<body style="background: url(image/sign.jfif);"> 
+<body>
 
-    
-     
+    <div class="container">
+        <form class="register-form">
+            <h2>Create Account</h2>
+            <p>Register to get started</p>
 
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
 
-        <style>
-            .css{
-                border: 5px solid purple;
-                text-align: center;
-                border-top:3px solid darkorange ;
-                border-bottom: 3px solid darkorange ;
-                border-left:  2px solid pink;
-                border-right: 2px solid pink ;
-                margin-left: 550PX;
-                margin-right: 550px;
-                margin-top: 200px;
-                margin-bottom: 200px; 
-                background-image: url(image/INSTA.jfif); 
-                padding: 50px; 
-                button:hover{
-                    background-color: blue;
-                    cursor: pointer;
-                }
-       }
-            
-       
+            <div class="input-box">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
 
-        </style>
+            <div class="input-box">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter phone number" required>
+            </div>
 
- 
+            <div class="input-box">
+                <label>Password</label>
+                <input type="password" placeholder="Create password" required>
+            </div>
 
-      <div class="css">
-         
-        <label for="">NAME</label> <br>
-        <input type=" name" placeholder="full name"> <br> <br>
-        <label for=" eamil"> email</label> <br>
-        <input type="text" placeholder="xyz@gmail"> <br> <br>
-        <label for="password">password</label> <br>
-        <input type="password" placeholder="xyz78634##"> <br><br>
-        <button>REGISTER</button>
+            <div class="input-box">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Confirm password" required>
+            </div>
 
+            <button type="submit">Register</button>
 
+            <p class="login-link">
+                Already have an account?
+                <a href="#">Login</a>
+            </p>
+        </form>
+    </div>
 
-
-
-
-      </div>
-
-
-
-      
 </body>
 </html>
